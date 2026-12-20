@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "dateien": {
+    "Lesetest Grüße.txt": {
+      "bytes": 42,
+      "sha256": "53e27f40a06f25019baecf382e580cca69eb34654c70b9321179b04f99df9a0c"
+    },
+    "Notizen mit Leerzeichen.txt": {
+      "bytes": 57,
+      "sha256": "7ce3d2e941390a606806728eb4f03e66281d6898fd06ff55a0b51dbba2d02789"
+    },
+    "inventar.json": {
+      "bytes": 54,
+      "sha256": "47dc10d4d4a523a1773345fb8d6b75abf3a16491b8830881c3cd51a15ea601cc"
+    }
+  }
+}
