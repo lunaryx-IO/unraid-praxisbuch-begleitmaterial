@@ -1,5 +1,5 @@
 #!/bin/bash
-# Nur im dokumentierten Unraid-Labor. Liest, schreibt oder verschiebt nichts.
+# Nur im dokumentierten Unraid-Labor. Liest die Testdatei und zeigt die Prüfsumme an.
 set -eu
 relativ='kurs/Lesetest Grüße.txt'
 anzahl=0

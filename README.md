@@ -1,6 +1,6 @@
 # Digitale Beilagen zu Unraid – Das umfassende Praxisbuch
 
-Begleitmaterial zu Franz Claus’ Praxisbuch für Unraid 7.4.1. Die Kapitel führen eigenständig durch den Aufbau. Hier finden Sie die Materialien zum Herunterladen und späteren Vertiefen.
+Hier finden Sie die Arbeitsblätter, Beispiele und weiterführenden Anleitungen zu Franz Claus’ Praxisbuch für Unraid 7.4.1. Sie können jede Anleitung direkt im Browser lesen oder [alle Beilagen als ZIP herunterladen](https://github.com/lunaryx-IO/unraid-praxisbuch-begleitmaterial/archive/refs/heads/main.zip). Entpacken Sie das Archiv vor der ersten Übung, damit die Bilder und Beispieldateien an der richtigen Stelle liegen.
 
 - [Arbeitsblätter für den Betrieb](vorlagen/arbeitsblaetter.md) und [Vorlage für die erste Rücksicherung](vorlagen/ruecksicherungsprotokoll.md)
 - [Synthetische Beispieldateien und Prüfwerkzeuge](beispiele/README.md)

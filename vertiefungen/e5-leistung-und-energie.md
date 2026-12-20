@@ -65,5 +65,3 @@ Ein Rechenbeispiel hilft, eine mögliche Energieeinsparung einzuordnen: 8 Watt w
 Notieren Sie im Versuchsblatt Ihre Vermutung, die Ausgangskonfiguration, den einzeln veränderten Faktor und mehrere Messwerte. Ergänzen Sie Nebenwirkungen und Rückweg. Beschreiben Sie danach möglichst konkret, was die Gegenprobe eingegrenzt hat, etwa: „Die große Datei bleibt am Array langsam, am Pool nicht; Client und Verbindung waren gleich.“ Damit haben Sie einen brauchbaren Ansatz für den nächsten Schritt, auch wenn die endgültige Ursache noch nicht feststeht.
 
 Nach der Inhaltsprüfung kehrt der Server in den normalen Betrieb zurück. Dazu gehören die vorgesehenen Sicherungs- und Wartungsjobs. Eigene Testdateien und zusätzliche Testfreigaben können nach Kontrolle ihres Inhalts entfernt werden. Die Messnotizen bleiben nützlich: Nach einem späteren Hardware- oder Softwarewechsel zeigen sie, unter welchen Bedingungen das frühere Ergebnis entstanden ist.
-
-**Ende des optionalen Expertenwissens E5.** Im folgenden Kapitel führen wir den Wiederanlauf zusammen. Die Diagnoseübungen und ihre Messwerte sind dafür keine Voraussetzung.

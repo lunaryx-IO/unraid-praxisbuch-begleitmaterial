@@ -76,7 +76,7 @@ Das zweite Projekt verwendet eine **zusätzliche** entbehrliche PCIe-GPU, die vo
 
 Erstellen Sie nach dem VM-Grundverfahren einen neuen Gast `linux-grafiktest` mit einer neuen virtuellen Disk und einer eigenen Ubuntu-Desktop-24.04-Installation. Verwenden Sie ausschließlich eine entbehrliche virtuelle Zielplatte; das ist nicht die physische Installation des unabhängigen Sicherungsrechners. Beginnen Sie mit VNC, einer dokumentierten Q35-/OVMF-Konfiguration, deaktiviertem Autostart und dem Standard-CPU-Verhalten. Der Gast muss zunächst ohne physische GPU mehrfach starten, seine Testdatei lesen und ordentlich herunterfahren können. Speichern Sie dann seine ausgeschaltete Definition und den vollständigen kalten Zustand wie in Kapitel 22. Dieser Linux-Versuch benötigt kein Windows-vTPM.
 
-Prüfen Sie bei eingeschaltetem Host anhand der Systemgeräteübersicht, dass die zusätzliche Karte und ihre mitzugebenden Funktionen keine benötigten Hostgeräte in derselben ungeeigneten Gruppe mitreißen. Bereiten Sie den oben beschriebenen selektiven VFIO-Rückweg vollständig vor. Wenn für Ihre Hardware ACS Override, ein fremdes vBIOS oder unbekannte Kernelmodule vorausgesetzt werden, gehört sie nicht zu diesem begrenzten Referenzversuch.
+Prüfen Sie bei eingeschaltetem Host anhand der Systemgeräteübersicht, dass die zusätzliche Karte und ihre mitzugebenden Funktionen keine benötigten Hostgeräte in derselben ungeeigneten Gruppe mitreißen. Bereiten Sie den in Kapitel 20 beschriebenen selektiven VFIO-Rückweg vollständig vor. Wenn für Ihre Hardware ACS Override, ein fremdes vBIOS oder unbekannte Kernelmodule vorausgesetzt werden, gehört sie nicht zu diesem begrenzten Referenzversuch.
 
 ## GPU-Zuweisung als einzelne Änderung durchführen
 
@@ -101,5 +101,3 @@ Dieser Weg folgt dem Prinzip der [Unraid-Gerätezuweisung](https://docs.unraid.n
 | Verhalten ändert sich erst nach Hostneustart | Persistente Bindung und vollständige VM-Definition mit dem vorherigen Stand vergleichen |
 
 Der Rückweg beginnt bei ausgeschaltetem Gast: Entfernen Sie ausschließlich die neue GPU-/Audiozuordnung aus seiner Definition und wählen Sie wieder die vorherige virtuelle Grafik. Stellen Sie die vorherige VFIO-Bindungsliste über den dokumentierten Weg wieder her, starten Sie den Host falls erforderlich neu und prüfen Sie erneut die VNC-VM. Bewahren Sie die Testdisk und das Protokoll, bis die ursprüngliche Funktion bestätigt ist.
-
-**Ende des optionalen Expertenwissens E4.** Für Kapitel 21 werden weder CPU-Isolation noch GPU-Passthrough gebraucht. Dort wechseln wir auf einen unabhängigen Sicherungsrechner: Eine VM auf diesem Host würde bei dessen Ausfall ebenfalls fehlen.

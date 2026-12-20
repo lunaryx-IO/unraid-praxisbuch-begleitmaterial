@@ -252,7 +252,7 @@ exec /bin/bash /mnt/apps/appdata/experten-jobs/jellyfin-export --erzeugen
 
 Führen Sie den neuen Job zuerst manuell aus und lesen Sie sein Log. Danach wählen Sie einen täglichen Termin, beispielsweise den Cron-Ausdruck `30 1 * * *` für 01:30 Uhr in der NAS-Zeitzone. Gleichen Sie abweichende Bedienelemente Ihrer Pluginversion mit deren Hilfe ab. Prüfen Sie den gespeicherten Zeitplan und anschließend den nächsten tatsächlichen Lauf; erst daran erkennen Sie, ob die Einrichtung auf Ihrem System wie vorgesehen arbeitet.
 
-Für den Verbraucher richten Sie auf `backup-lab` einen **eigenen** Healthchecks-Check `jellyfin-externe-sicherung` wie oben mit einem Tag plus zwölf Stunden Toleranz ein. Er erhält zwei neue root-eigene Dateien mit Modus `600`: `jellyfin-erfolg.conf` und `jellyfin-fehler.conf` unter `/root/.config/unraid-backup/`. Deren Aufbau entspricht den bereits erklärten curl-Dateien, aber mit der neuen Ping-URL beziehungsweise `/fail`. Ein Erfolg des Kurs-Jobs darf diesen Check nicht bedienen.
+Für den Verbraucher richten Sie auf `backup-lab` einen **eigenen** Healthchecks-Check `jellyfin-externe-sicherung` wie in Kapitel 27 mit einem Tag plus zwölf Stunden Toleranz ein. Er erhält zwei neue root-eigene Dateien mit Modus `600`: `jellyfin-erfolg.conf` und `jellyfin-fehler.conf` unter `/root/.config/unraid-backup/`. Deren Aufbau entspricht den bereits erklärten curl-Dateien, aber mit der neuen Ping-URL beziehungsweise `/fail`. Ein Erfolg des Kurs-Jobs darf diesen Check nicht bedienen.
 
 Speichern Sie drei neue Units unter `/etc/systemd/system/`. `unraid-jellyfin-backup.service` enthält:
 
@@ -316,5 +316,3 @@ Vor unbeaufsichtigtem Betrieb gehören Gegenproben dazu: falsche Ziel-UUID; fehl
 Die Beispiele bewahren alte Sätze und Restic-Snapshots auf. Legen Sie nach der Beobachtung des Wachstums eine begrenzte Aufbewahrung fest und prüfen Sie zuvor die zweite unabhängige Kopie. Mindestens der letzte tatsächlich restaurierte Satz bleibt erhalten. Räumen Sie nur außerhalb laufender Erzeuger-, Transport- und Restorejobs auf. Bei einem Platzalarm hilft diese vorbereitete Regel, benötigte Rückkehrstände von entbehrlichen Ausgaben zu unterscheiden.
 
 Für eine spätere Übertragung auf Immich tritt dessen abgestimmter Datenbankdump mit Dateibestand an die Stelle des Jellyfin-Archivs. Bei Paperless gehören Anwendungsexport und Konfiguration zusammen, bei VMs der dokumentierte kalte Gesamtzustand. Je Anwendung benötigen Sie eigene Pflichtdateien, Fristen, Zustände und einen unabhängig zugeordneten Check. Wiederverwendbar sind das Prinzip abgeschlossener Sätze, Identitätsprüfung, Sperre, Aktualitätskontrolle und Erfolg erst nach externem Transport.
-
-**Ende des optionalen Expertenwissens E6.** Der manuelle Sicherungsweg bleibt weiterhin nutzbar. Die Automatisierung baut auf dessen erprobter Rücksicherung auf; für das folgende Leistungskapitel ist dieser Ausbau keine Voraussetzung.
