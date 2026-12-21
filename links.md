@@ -159,14 +159,14 @@ Hier finden Sie die Webadressen aus „Unraid – Das umfassende Praxisbuch“. 
 
 ## Kapitel 16
 
-- **57** · [Compose-Vorlage für Immich 3.4.2](https://raw.githubusercontent.com/immich-app/immich/v3.4.2/docker/docker-compose.yml)
+- **57** · [Compose-Vorlage für Immich 4.0.0](https://github.com/immich-app/immich/releases/download/v4.0.0/docker-compose.yml)
 - **58** · [Immich-Systemanforderungen](https://docs.immich.app/install/requirements/)
 - **59** · [Immich mit Docker Compose installieren](https://docs.immich.app/install/docker-compose/)
-- **60** · [Immich 3.4.2](https://github.com/immich-app/immich/releases/tag/v3.4.2)
-- **61** · [Immich 3.4.2 und zugehörige Prüfsummen](https://github.com/immich-app/immich/releases/expanded_assets/v3.4.2)
+- **60** · [Immich 4.0.0](https://github.com/immich-app/immich/releases/tag/v4.0.0)
+- **61** · [Immich 4.0.0 und zugehörige Prüfsummen](https://github.com/immich-app/immich/releases/expanded_assets/v4.0.0)
 - **62** · [Immich aktualisieren](https://docs.immich.app/install/upgrading/)
-- **63** · [Immich 4.0.0-rc.1](https://github.com/immich-app/immich/releases/tag/v4.0.0-rc.1)
-- **64** · [Immich 3.4](https://github.com/immich-app/immich/releases/tag/v3.4.0)
+- **63** · [Immich-Leitfaden zum Wechsel auf Version 4](https://immich.app/blog/v4-migration)
+- **64** · [Immich-Dokumentation zu Schlagwörtern](https://docs.immich.app/features/tags/)
 - **65** · [Externe Bibliotheken in Immich](https://docs.immich.app/features/libraries/)
 - **66** · [Immich – Sicherung und Wiederherstellung](https://docs.immich.app/administration/backup-and-restore/)
 - **67** · [Teilnahme an der Beta von FUTO Cloud](https://docs.futo.cloud/getting-started/beta)
@@ -297,6 +297,8 @@ Hier finden Sie die Webadressen aus „Unraid – Das umfassende Praxisbuch“. 
 [Zur Kapitelwahl](#links-zum-buch)
 
 ## Kapitel 27
+
+- **63** · [Immich-Leitfaden zum Wechsel auf Version 4](https://immich.app/blog/v4-migration)
 
 - **129** · [Unterstützung der einzelnen Unraid-Versionen](https://docs.unraid.net/unraid-os/updating-unraid/release-types/)
 - **130** · [Neuerungen in Unraid 7.3.6](https://docs.unraid.net/unraid-os/release-notes/7.3.6/)
